@@ -91,7 +91,7 @@
 2. Navigate to the cloned folder.
     - `cd Integrated-Resource-Planning-System-IRPS`
 
-3. In `enx-example`, you can change the `ERPNEXT_SERVER_PORT` and `MARIADB_SERVER_PORT` variables. Copy environment variables from the `env-example` file into `.env` file.
+3. In `env-example`, you can change the `ERPNEXT_SERVER_PORT` and `MARIADB_SERVER_PORT` variables. Copy environment variables from the `env-example` file into `.env` file.
     - Upon successful setup, you can access ERPNext via port number `ERPNEXT_SERVER_PORT`
     - For Metabase Integration, you would need to connect to Mariadb via `MARIADB_SERVER_PORT`
     - `cp env-example .env`
@@ -112,12 +112,12 @@
     - Password: `admin`
 
 ### 6. Stopping Docker Containers
-1. To stop all the docker containers related to your `<peoject-name`> project
+1. To stop all the docker containers related to your `<project-name>` project
     - In the `Integrated-Resource-Planning-System-IRPS` directory, run `docker-compose -p <project-name> stop`
     - For example, `docker-compose -p project1 stop`
 
 ### 7. Starting Docker Containers
-1. To start up all the docker containers related to your `<peoject-name`> project
+1. To start up all the docker containers related to your `<project-name>` project
     - In the `Integrated-Resource-Planning-System-IRPS` directory, run `docker-compose -p <project-name> start`
     - For example, `docker-compose -p project1 start`
 
@@ -138,6 +138,7 @@
 2. Alternatives:
     1. [Online Backup (Automatic)](https://docs.google.com/document/d/1nFbnYwB1hkFBeqMrb35IOHjo7M4PF9sRGHR08TtVJ6w/edit?usp=sharing)
     2. [Local Backup (Manual)](https://docs.google.com/document/d/1x_-71FcPrrhF7vvuBX37G0No-TlPxyTQNcQWuN0f8cE/edit?usp=sharing)
+    - This documentation has errors, Do not use _ but use - ! so it's project1-erpnext-python-1
     3. [Local Backup (Automatic)](https://docs.google.com/document/d/1Is8J244t_-t4Ue4bbgPr0Y4P20-0wFKE5IkGEPYU-cE/edit?usp=sharing)
 
 ## Restore
