@@ -8,8 +8,8 @@ from datetime import datetime
 
 # === ERPNext CONFIGURATION ===
 BASE_URL = "http://localhost:8000"
-API_KEY = "5d3a57f04119bca"
-API_SECRET = "c9769f2a12d5bc6"
+API_KEY = "REPLACE API KEY HERE"
+API_SECRET = "REPLACE API SECRET VALUE HERE"
 
 AUTH_HEADER = {
     "Authorization": f"token {API_KEY}:{API_SECRET}",
@@ -21,7 +21,7 @@ LOG_FILE = "error_log.txt"
 
 # === NODE-RED CONFIGURATION ===
 # Adjust these to match your Node-RED endpoints
-NODE_RED_URL = "http://192.168.8.150:1880"
+NODE_RED_URL = "http://yournoderedipaddress/"
 NODE_RED_TRIGGER = "/trigger_sorting"     # HTTP In node that starts sorting
 NODE_RED_STATUS = "/sorting_status"       # endpoint that returns {"status":"done"} for a stock_entry
 NODE_HEADERS = {"Content-Type": "application/json"}

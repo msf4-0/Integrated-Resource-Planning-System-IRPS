@@ -7,8 +7,8 @@ from datetime import datetime
 
 # === CONFIGURATION ===
 BASE_URL = "http://localhost:8000"
-API_KEY = "43fd33ddcda2fe6"
-API_SECRET = "0955c609f037d12"
+API_KEY = "REPLACE API KEY HERE"
+API_SECRET = "REPLACE API SECRET VALUE HERE"
 
 AUTH_HEADER = {
     "Authorization": f"token {API_KEY}:{API_SECRET}",
@@ -19,8 +19,8 @@ PROCESSED_FILE = "processed_so.json"
 LOG_FILE = "error_log.txt"
 
 # === OCTOPRINT CONFIG (printer6 / GOLD) ===
-OCTOPRINT_URL = "http://192.168.8.249/SHRDCPrinter6"
-OCTOPRINT_API_KEY = "cnya_g4JxPzXap7pBxszMWjzgtsUWULrNlJerQSHYGg"
+OCTOPRINT_URL = "http://youipaddress/SHRDCPrinter#"
+OCTOPRINT_API_KEY = "REPLACE API KEY HERE"
 OCTO_HEADERS = {"X-Api-Key": OCTOPRINT_API_KEY}
 
 # === ITEM → GCODE Mapping ===

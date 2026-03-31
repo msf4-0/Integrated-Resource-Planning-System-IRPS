@@ -2,8 +2,8 @@ import requests
 import json
 
 BASE_URL = "http://localhost:8000"
-API_KEY = "50888bcaf6d0f88"
-API_SECRET = "010a4174ecf21bf"
+API_KEY = "REPLACE API KEY HERE"
+API_SECRET = "REPLACE API SECRET VALUE HERE"
 
 AUTH_HEADER = {
     "Authorization": f"token {API_KEY}:{API_SECRET}",

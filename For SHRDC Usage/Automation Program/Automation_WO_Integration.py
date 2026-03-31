@@ -7,8 +7,8 @@ from datetime import datetime
 
 # === CONFIGURATION ===
 BASE_URL = "http://localhost:8000"
-API_KEY = "5d3a57f04119bca"
-API_SECRET = "c9769f2a12d5bc6"
+API_KEY = "REPLACE API KEY HERE"
+API_SECRET = "REPLACE API SECRET VALUE HERE"
 
 AUTH_HEADER = {
     "Authorization": f"token {API_KEY}:{API_SECRET}",

@@ -2,8 +2,8 @@ import requests
 import time
 
 # === CONFIG ===
-OCTOPRINT_URL = "http://192.168.8.249/SHRDCPrinter6"  # your OctoPrint URL
-OCTOPRINT_API_KEY = "cnya_g4JxPzXap7pBxszMWjzgtsUWULrNlJerQSHYGg"
+OCTOPRINT_URL = "http://youipaddress/SHRDCPrinter#"  # your OctoPrint URL
+OCTOPRINT_API_KEY = "REPLACE API KEY HERE"
 
 headers = {"X-Api-Key": OCTOPRINT_API_KEY}
 

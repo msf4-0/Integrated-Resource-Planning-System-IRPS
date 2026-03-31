@@ -4,7 +4,7 @@ import sys
 import threading
 from flask import Flask, request
 
-NODE_RED_URL = "http://192.168.8.227:1880"
+NODE_RED_URL = "http://yournoderedipaddress/"
 PYTHON_PORT = 5000
 
 # --- Flask setup ---

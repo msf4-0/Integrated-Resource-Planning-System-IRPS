@@ -1,6 +1,6 @@
 import requests
 
-NODE_RED_URL = "http://192.168.8.201:1880/test"  # change to your Node-RED IP
+NODE_RED_URL = "http://yournoderedipaddress/"  # change to your Node-RED IP
 
 def test_connection():
     try:
